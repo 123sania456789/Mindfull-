@@ -253,9 +253,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support & Contact
 
-- **Email**: imamfaisal36@gmail.com
+- **Email**: 20P0245sania@gmail.com
 - **Documentation**: 
-- **Issues**: [GitHub Issues](https://github.com/faisalimam1/ai-mental-health/issues)
+- **Issues**: [GitHub Issues](https://github.com/123sania456789/Mindfull-)
 
 ---
 
